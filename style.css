@@ -1,0 +1,60 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: hsl(0, 0%,10%);
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    align-items: center;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+.content{
+    background-color: hsl(0, 0%,15%);
+    padding: 35px;
+    max-width: 600px;
+    border-radius: 10px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    gap: 7px;
+}
+.content img{
+    border-radius: 50%;
+    height: 175px;
+    width: 175px;
+    margin-inline: auto;
+    margin-bottom: 20px;
+}
+.content h4{
+    color: yellowgreen;
+    margin-bottom: 10px;
+}
+.content ul{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+.content p{
+    margin-bottom: 5px;
+}
+.content ul li{
+    background-color: hsl(0, 0%,25%);
+    font-size: 15px;
+    padding: 5px;
+    border-radius: 5px;
+    
+}
+.content ul li a{
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    font-style: normal;
+}
